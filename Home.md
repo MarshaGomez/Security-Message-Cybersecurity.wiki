@@ -26,7 +26,7 @@
 
 ### Base Idea Diagram
  
-![Base Idea](https://github.com/MarshaGomez/Security-Message-Cybersecurity/blob/main/img/Base_Idea.png)
+![Base Idea](https://github.com/MarshaGomez/Security-Message-Cybersecurity/blob/main/Documentation/img/Base_Idea.png)
 
 ## General Guideline
 
