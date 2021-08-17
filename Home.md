@@ -22,7 +22,11 @@
 ## Server assumptions
 * The server is **“honest-but-curious”**:
      * It will not communicate false public keys on purpose. (When the server communicates the public key of the user “Alice”, the receiving client trusts that the server has given it the Alice’s public key).
-     * It would try to understand the content of the communications between clients. (Your job is to avoid that this happens)
+     * It would try to understand the content of the communications between clients.
+
+### Base Idea Diagram
+ 
+![Base Idea](https://github.com/MarshaGomez/Security-Message-Cybersecurity/blob/main/img/Base_Idea.png)
 
 ## General Guideline
 
