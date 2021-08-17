@@ -2,12 +2,12 @@
 
 * Users are already registered on the server through public keys. Users authenticate themselves through said public key.
 * After the log-in, a user can see other available users logged to the server.
-* An user can send a “request to talk” message to another user.
-* The user who receives the “request to talk” can either accept or refuse.
+* An user can send a **“request to talk”** message to another user.
+* The user who receives the **“request to talk”** can either accept or refuse.
 * If the request is accepted, the users proceed to chat through the server using an end-to-end encrypted and authenticated communication.
-* When the client application starts, Server and Client must authenticate.
-     * Server authenticate with a public key certified by a certification authority.
-     * Client authenticate with a public key (pre-installed on server). The corresponding private key is protected with a password on each client.
+* When the client application starts, Server and Client authenticate:
+     * _Server_ authenticate with a public key certified by a certification authority.
+     * _Client_ authenticate with a public key (pre-installed on server). The corresponding private key is protected with a password on each client.
 * After authentication, a symmetric session key is negotiated.
      * The negotiation provide Perfect Forward Secrecy.
      * All session messages be encrypted and authenticated.
@@ -34,9 +34,12 @@
 * Key establishment protocol establish one (or more) symmetric session key(s) with public-key crypto.
 * Then, session protocol use session key(s) to communicate.
 * Communication must be confidential, authenticated, and protected against replay.
-     * No coding vulnerabilities (use secure coding principles)
+     * No coding vulnerabilities (Secure coding principles)
 * Manage malformed messages
-     
+
+
+
+-------------------- Complete -----------------------
 ## Project specifications 
 
 ## Design choices
