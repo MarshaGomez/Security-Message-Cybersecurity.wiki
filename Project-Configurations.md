@@ -12,5 +12,7 @@
     * **Certification Validity**: 10 years
     * **Password:** root
 
-![SimpleAuthorityCA](https://github.com/MarshaGomez/Security-Message-Cybersecurity/blob/main/Documentation/img/SimpleAuthorityCA.PNG)
+
+
+<img src="https://github.com/MarshaGomez/Security-Message-Cybersecurity/blob/main/Documentation/img/SimpleAuthorityCA.PNG" width="50%" height="50%" />
 
