@@ -1,0 +1,2 @@
+1. [Home](https://github.com/MarshaGomez/Security-Message-Cybersecurity/wiki/Home)
+2. [Project Configurations](https://github.com/MarshaGomez/Security-Message-Cybersecurity/wiki/Project-Configurations)
