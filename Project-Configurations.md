@@ -1,4 +1,7 @@
-# Certificate Generation
+# Introduction 
+On this section we show you the principal configuration we apply for the generation of the Certification, Public Key, Private Key and Session Key.
+
+## Certificate Generation
 
 * We need a trusted third entity called certification authority (CA).
 * Everyone trusts the CA.
